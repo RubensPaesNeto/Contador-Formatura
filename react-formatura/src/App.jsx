@@ -1,5 +1,6 @@
 import React from 'react'
 import Countdown from './components/Countdown'
+import bannerTurma from './assets/banner.jpg'
 
 
 export default function App(){
@@ -33,7 +34,7 @@ return (
 <div className="card" style={{marginBottom:12}}>
 <div className="image-placeholder">
   <img
-  src="/src/assets/logo da info 6B.jpg"
+  src={bannerTurma}
   alt="Banner da turma"
   className="image-placeholder"
   style={{ objectFit: 'cover' }}
